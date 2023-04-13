@@ -1,4 +1,4 @@
-# Video demo
+# # Video demo
 Watch the video to find more about our SmartGarden system! Video includes an introduction to basic SmartGarden functions, and show how demo works.
 **add video here**
 
