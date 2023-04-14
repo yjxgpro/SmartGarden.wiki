@@ -1,3 +1,6 @@
-1. Hardware
-2. Drivers
-3. 
+* [Home](home.md)
+* Getting Started
+  * [Installation](installation.md)
+  * [Usage](usage.md)
+* [FAQ](faq.md)
+* [Contact Us](contact.md)
