@@ -1,6 +1,6 @@
-* [Home](home.md)
-* Getting Started
-  * [Installation](installation.md)
-  * [Usage](usage.md)
-* [FAQ](faq.md)
-* [Contact Us](contact.md)
+* Tutorials
+  * [Beginner Tutorials](beginner_tutorials.md)
+  * [Advanced Tutorials](advanced_tutorials.md)
+* Documentation
+  * [Getting Started](getting_started.md)
+  * [API Reference](api_reference.md)
