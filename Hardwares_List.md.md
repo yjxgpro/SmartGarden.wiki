@@ -12,3 +12,6 @@
 * x2 pan-tilt mount
 * x1 electric fan
 
+![7)2BD9GBCW2ZK RFJ0~91~I](https://user-images.githubusercontent.com/63788203/232111991-ded0b773-e84d-44ad-95dd-f244d1930514.png)
+
+
