@@ -8,4 +8,4 @@ Follow us and build your own Smartgarden assistant!
   * [API Reference](api_reference.md)
 # 3.GUI
   * [UDP](UDP.md)
-  * GUI Window(gui_window.md)
+  * [GUI Window](gui_window.md)
