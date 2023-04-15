@@ -15,3 +15,21 @@ Watch the video to find more about our SmartGarden system! Video includes an int
 video
 
 Full instructions on how to build and run it can be found in the build manual in our sidebar
+
+# Home
+
+## Welcome
+
+<div id="welcome">
+
+这里是欢迎内容
+
+</div>
+
+## Video
+
+<div id="video">
+
+这里是视频内容
+
+</div>
