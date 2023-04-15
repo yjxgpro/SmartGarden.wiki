@@ -1,5 +1,16 @@
 ##  1. Xiao (GitHub username: [AymenB98](https://github.com/AymenB98)) GUID: 2258021
 ### Software
+Responsible for pest detection algorithm and connection with servo
+* camera.h
+* pestDetect.cpp
+* ServoGetSample.cpp
+* CMakeLists.txt
+Also wrote part of the gui
+* MainWindow.h
+* MainWindow.cpp
+* main.cpp
+### Hardware
+* Helped with servo setup
 ### Hardware
 ### 
 ### 
