@@ -1,4 +1,4 @@
-**Welcome to the SmartGarden wiki!**
+Welcome to the SmartGarden wiki!
 ---
 The SmartGarden project is an intelligent device for plant care designed around the Raspberry Pi and equipped with various sensors. Upon startup, SmartGarden performs a "diagnosis" of the user's plants, reading multiple data points including humidity and light levels, and providing real-time compensation to ensure that the plants are always in optimal condition. Additionally, users can observe the status of their plants through a QT interface.
 
@@ -7,7 +7,7 @@ A research report from NASA in the United States shows that indoor landscape pla
 In this demo, we have selected snake plant, an entry-level plant, as the display plant. It prefers loose soil, light, and has no outstanding requirements for water. In the subsequent versions, we will upload a database of plant growth habits. The system will identify the current user's plant category and change the relevant parameters to provide the most suitable environment for your plant.
 
 
-**Video demo**  
+Video demo
 ---
 
 Watch the video to find more about our SmartGarden system! Video includes an introduction to basic SmartGarden functions, and show how demo works.
