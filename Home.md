@@ -6,7 +6,7 @@ A research report from NASA in the United States shows that indoor landscape pla
 In this demo, we have selected snake plant, an entry-level plant, as the display plant. It prefers loose soil, light, and has no outstanding requirements for water. In the subsequent versions, we will upload a database of plant growth habits. The system will identify the current user's plant category and change the relevant parameters to provide the most suitable environment for your plant.
 
 
-Video demo
+[Video demo]{target="_blank"}
 Watch the video to find more about our SmartGarden system! Video includes an introduction to basic SmartGarden functions, and show how demo works.
 **add video here**
 
