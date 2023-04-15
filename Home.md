@@ -1,5 +1,4 @@
-Welcome to the SmartGarden wiki!
----
+Welcome to the SmartGarden wiki!  
 The SmartGarden project is an intelligent device for plant care designed around the Raspberry Pi and equipped with various sensors. Upon startup, SmartGarden performs a "diagnosis" of the user's plants, reading multiple data points including humidity and light levels, and providing real-time compensation to ensure that the plants are always in optimal condition. Additionally, users can observe the status of their plants through a QT interface.
 
 A research report from NASA in the United States shows that indoor landscape plants can help remove pollutants such as cigarette smoke and possible radon from indoor air [1]. Affected by the COVID-19, people's demand for home decoration and indoor flowers has increased, becoming a growth point in the flower market. The overall size of the UK flower market is expected to reach £2.4 billion in 2021. Like humans, plants can only grow healthily in suitable environments. Different categories of plants have different preferences for light, temperature, and humidity conditions [2]. However, people are sometimes too busy with work and neglect the greenery in their homes. At this time, SmartGarden can provide attentive service to automatically take care of your plants.
