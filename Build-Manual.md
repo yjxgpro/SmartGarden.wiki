@@ -3,7 +3,7 @@ Follow us and build your own Smartgarden assistant!
 # 1.Hardwares
   * [Hardwares List](Hardwares_List.md)
   * [Instruction](Instruction.md)
-# 2.[Drivers](_Drivers.md)
+# 2.Drivers
   * [CMake](CMake.md)  
 -Found at https://cmake.org/
   * [Pigpio](Pigpio.md)
