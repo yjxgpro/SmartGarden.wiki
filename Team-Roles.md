@@ -22,5 +22,14 @@ Responsible for servo pest tracking algorithm
 ### Hardware
 * Servo and pan-tilt setup
 
-##  1. Aymen Benylles (GitHub username: [AymenB98](https://github.com/AymenB98)) GUID: 2258021
+##  3. Cheng Cai (GitHub username: [midnightc160](https://github.com/midnightc160)) GUID: 2740656
+### Software
+Responsible for light care for plant.
+* BH1750.cpp
+* BH1750.H
+### Hardware
+* 
+### Social Media
+### Misc
+### Wiki
 ##  1. Aymen Benylles (GitHub username: [AymenB98](https://github.com/AymenB98)) GUID: 2258021
