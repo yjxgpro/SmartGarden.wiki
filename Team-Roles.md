@@ -16,7 +16,7 @@ Also wrote part of the gui
  
 ##  2. Anthony Jin (GitHub username: [Anthont-Jin](https://github.com/Anthony-Jin)) GUID: 2789782
 ### Software
-Responsible for pest tracking algorithm using servo
+Responsible for servo pest tracking algorithm
 * Servo_new.cpp
 
 ### Hardware
