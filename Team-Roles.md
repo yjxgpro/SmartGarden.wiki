@@ -1,4 +1,4 @@
-##  1. Xiao (GitHub username: [AymenB98](https://github.com/AymenB98)) GUID: 2258021
+##  1. Xiao (GitHub username: [yjxgori](https://github.com/AymenB98)) GUID: 2258021
 ### Software
 Responsible for pest detection algorithm and connection with servo
 * camera.h
