@@ -12,6 +12,9 @@ For details on installing i2c, please see: ***.
 ### Water pump motor
 ### 
 write here
+
+## Pan-tilt mount
+
 ## Servo motors
 
 <img src="https://user-images.githubusercontent.com/34979848/232324494-94dc2eec-28e0-475a-bcaf-cdbd2ed79437.png" alt="SG90" width="400" height="300"/>
@@ -25,4 +28,4 @@ As the bug shows up, it gets detected by the camera and the coordinates are retu
 <img src="https://user-images.githubusercontent.com/34979848/232324928-186db1f3-ed10-4e93-919b-cc18f872d5ec.png" alt="FanMotor" width="400" height="300"/>
 <img src="https://user-images.githubusercontent.com/34979848/232324908-6c58f749-bd61-4bc5-8519-16a34dd1344f.png" alt="SG90" width="400" height="300"/>
 
-A 130 size 3-6V Dc motor with a fan blade is mounted on top of the pan-tilt. 
+A 130 size 3-6V Dc motor with a fan blade is mounted on top of the pan-tilt. (Add wiring...)
