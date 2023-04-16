@@ -9,6 +9,8 @@ Click here:
 
 For details on installing i2c, please see: ***.
 ## L289n
+<img src="https://user-images.githubusercontent.com/34979848/232326506-191fba8b-e9ad-42c0-b5f8-483abf1a0818.png" alt="L298N" width="400" height="300"/>
+
 ### Water pump motor
 ### 
 write here
@@ -17,6 +19,9 @@ write here
 
 <img src="https://user-images.githubusercontent.com/34979848/232325397-8b7c3601-2b3e-4678-8b3e-1f40f9b29acc.png" alt="PTkit" width="400" height="300"/>
 <img src="https://user-images.githubusercontent.com/34979848/232325422-3e05d154-005c-4990-95e9-906357b5781e.png" alt="PT" width="400" height="300"/>
+
+###
+The pan-tilt allows around 180 degrees of yaw and 150 degrees of pitch movement (Note that this may differ depending on the servo used). Assemble the pan-tilt and two SG90 micro servos as in the image on the right. This will be used as the pest-tracking platform. 
 
 ## Servo motors
 
