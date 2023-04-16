@@ -13,7 +13,8 @@ For details on installing i2c, please see: ***.
 ### 
 write here
 ## Servo motors
-![SG90](https://user-images.githubusercontent.com/34979848/232324494-94dc2eec-28e0-475a-bcaf-cdbd2ed79437.png)
+
+<img src="https://user-images.githubusercontent.com/34979848/232324494-94dc2eec-28e0-475a-bcaf-cdbd2ed79437.png" alt="SG90" width="400" height="300"/>
 
 Two SG90 servos are required for the pan-tilt pest tracking mechanism. There are three wires on each servo that should be connected with +5V, GND and PWM. The colours of the wires may not be the same on every model but, in general, the middle one is +5V and the one with the darkest colour is GND. The PWM ports of the yaw and pitch servos should be connected to GPIO 17 and 18.
 
