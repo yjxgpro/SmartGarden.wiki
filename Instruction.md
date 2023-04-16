@@ -21,4 +21,8 @@ Two SG90 servos are required for the pan-tilt pest tracking mechanism. There are
 As the bug shows up, it gets detected by the camera and the coordinates are returned. Servo_new.cpp maps these 2-D coordinates into pitch and yaw angles and calculates the corresponding PWM periods so that the pan-tilt always points to the bug.
 
 ## Fan blade and motor
+
+<img src="https://user-images.githubusercontent.com/34979848/232324928-186db1f3-ed10-4e93-919b-cc18f872d5ec.png" alt="FanMotor" width="400" height="300"/>
+<img src="https://user-images.githubusercontent.com/34979848/232324908-6c58f749-bd61-4bc5-8519-16a34dd1344f.png" alt="SG90" width="400" height="300"/>
+
 A 130 size 3-6V Dc motor with a fan blade is mounted on top of the pan-tilt. 
