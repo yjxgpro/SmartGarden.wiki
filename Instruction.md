@@ -21,7 +21,7 @@ write here
 <img src="https://user-images.githubusercontent.com/34979848/232325422-3e05d154-005c-4990-95e9-906357b5781e.png" alt="PT" width="400" height="300"/>
 
 ###
-The pan-tilt allows around 180 degrees of yaw and 150 degrees of pitch movement (Note that this may differ depending on the servo used). Assemble the pan-tilt and two SG90 micro servos as in the image on the right. This will be used as the pest-tracking platform. 
+The pan-tilt allows around 180 degrees of yaw and 150 degrees of pitch movement (Note that this may differ depending on the servo used). Assemble the pan-tilt and two SG90 micro servos as in the image on the right, and make sure to mount the base on firm surfaces. This will be used as the pest-tracking platform. 
 
 ## Servo motors
 
@@ -37,4 +37,4 @@ As the bug shows up, it gets detected by the camera and the coordinates are retu
 <img src="https://user-images.githubusercontent.com/34979848/232324928-186db1f3-ed10-4e93-919b-cc18f872d5ec.png" alt="FanMotor" width="400" height="300"/>
 <img src="https://user-images.githubusercontent.com/34979848/232324908-6c58f749-bd61-4bc5-8519-16a34dd1344f.png" alt="SG90" width="400" height="300"/>
 
-A 130 size 3-6V Dc motor with a fan blade is mounted on top of the pan-tilt. (Add wiring...)
+A 130 size 3-6V Dc motor with a fan blade is mounted on top of the pan-tilt. The positive and negative terminals of the motor are connected to Out_3 and Out_4 pins of the L298n motor drive.
