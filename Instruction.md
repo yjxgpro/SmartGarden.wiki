@@ -37,4 +37,5 @@ As the bug shows up, it gets detected by the camera and the coordinates are retu
 <img src="https://user-images.githubusercontent.com/34979848/232324928-186db1f3-ed10-4e93-919b-cc18f872d5ec.png" alt="FanMotor" width="400" height="300"/>
 <img src="https://user-images.githubusercontent.com/34979848/232324908-6c58f749-bd61-4bc5-8519-16a34dd1344f.png" alt="SG90" width="400" height="300"/>
 
-A 130 size 3-6V Dc motor with a fan blade is mounted on top of the pan-tilt. The positive and negative terminals of the motor are connected to Out_3 and Out_4 pins of the L298n motor drive.
+###
+A 130 size 3-6V DC motor with a fan blade is mounted on top of the pan-tilt. The positive and negative terminals of the motor are connected to Out_3 and Out_4 pins of the L298n motor drive.
