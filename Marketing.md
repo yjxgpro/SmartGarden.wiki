@@ -14,6 +14,6 @@ This page mainly introduces the promotion and publicity work of Smartgarden, aim
 ## Promotion
 * The product has a presence on Github,Twitter and YouTube.
 * Posts were made to the social media accounts, advertising current progress as well as introducing the team behind Smartgarden.
-* 
-* 
-* 
+* Each social media account will provide a brief description of the project on the homepage to attract target users.
+* Posts are tagged with appropriate topic tags to attract interested individuals to join our social media.
+* All contact information is made public on our social media accounts, making it easy for our target audience to reach out to us for more information.
