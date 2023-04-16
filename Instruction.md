@@ -16,4 +16,5 @@ write here
 Two SG90 servos are required for the pan-tilt pest tracking mechanism. There are three wires on each servo that should be connected with +5V, GND and PWM. The colours of the wires may not be the same on every model but, in general, the middle one is +5V and the one with the darkest colour is GND. The PWM ports of the yaw and pitch servos should be connected to GPIO 22 and 27.
 
 As the bug shows up, it gets detected by the camera and the coordinates are returned. Servo_new.cpp maps theses 2-D coordinates into pitch and yaw angles and calculates the corresponding PWM periods so that the pan-tilt always points to the bug.
-## Light sensor
+
+## Fan motor
