@@ -26,7 +26,7 @@ Responsible for servo pest tracking algorithm
 ### Software
 Responsible for light care for plant.
 * BH1750.cpp
-* BH1750.H
+* BH1750.h
 ### Hardware
 * 
 ### Social Media
