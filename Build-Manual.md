@@ -1,4 +1,4 @@
-**# Set up your own Smartgarden**  
+# Set up your own Smartgarden 
 Follow us and build your own Smartgarden assistant!
 # 1.Hardwares
   * [Hardwares List](Hardwares_List.md)
