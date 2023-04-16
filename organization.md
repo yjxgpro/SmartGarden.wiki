@@ -9,6 +9,8 @@ To ensure a good working environment the following was setup:
 ### Communication
 * Two offline classes organized by the school every week. 
 * One offline meeting on Mondays and one online communication on Wednesdays.
+* Communication platform :Wechat What's APP  
+
 Each team member shares the latest project progress, encountered difficulties, and new ideas that can optimize the project in this process.
 ### A shared OneDrive folder
 Important information for online meetings, hardware device datasheets, materials for writing the wiki, and other files are all uploaded to OneDrive for easy access by all members.
