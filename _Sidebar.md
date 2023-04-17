@@ -1,7 +1,7 @@
 ### Home
 [**Home**](https://github.com/yjxgpro/SmartGarden/wiki#welcome-to-the-smartgarden-wiki)
 ### Build Manual
-[**1.Hardwares**](https://github.com/yjxgpro/SmartGarden/wiki/Hardwares_List)  
+[**1.Hardwares**](https://github.com/yjxgpro/SmartGarden/wiki/Set-up-your-own-SmartGarden!)  
 [**2.Drivers**](https://github.com/yjxgpro/SmartGarden/wiki/Drivers)  
 [**3.GUI and Running the Smartgarden**](https://github.com/yjxgpro/SmartGarden/wiki/gui_window.md)  
 ### GUI Design
