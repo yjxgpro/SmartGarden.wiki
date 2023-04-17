@@ -83,3 +83,4 @@ Windows
 * [Drivers](https://github.com/yjxgpro/SmartGarden/wiki/Drivers)   
 * [Harewares](https://github.com/yjxgpro/SmartGarden/wiki/Set-up-your-own-SmartGarden!)  
 * [GUI and running Smartgarden](https://github.com/yjxgpro/SmartGarden/wiki/gui_window.md)
+* [Analysis](https://github.com/yjxgpro/SmartGarden/wiki/analysis)
