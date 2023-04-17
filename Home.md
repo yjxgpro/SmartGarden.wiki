@@ -6,7 +6,7 @@ The SmartGarden project is an intelligent device for plant care designed around 
 
 A research report from NASA in the United States shows that indoor landscape plants can help remove pollutants such as cigarette smoke and possible radon from indoor air [[1]](https://ntrs.nasa.gov/citations/19930073077). Affected by the COVID-19, people's demand for home decoration and indoor flowers has increased, becoming a growth point in the flower market. The overall size of the UK flower market is expected to reach £2.4 billion in 2021. Like humans, plants can only grow healthily in suitable environments. Different categories of plants have different preferences for light, temperature, and humidity conditions [[2]](https://www.thespruce.com/snake-plant-care-overview-1902772). However, people are sometimes too busy with work and neglect the greenery in their homes. At this time, SmartGarden can provide attentive service to automatically take care of your plants.
 
-In this demo, we have selected snake plant, an entry-level plant, as the display plant. It prefers loose soil, light, and has no outstanding requirements for water. In the subsequent versions, we will upload a database of plant growth habits. The system will identify the current user's plant category and change the relevant parameters to provide the most suitable environment for your plant.
+In this demo, we have selected cactus, an entry-level plant, as the display plant. It prefers loose soil, light, and has no outstanding requirements for water. In the subsequent versions, we will upload a database of plant growth habits. The system will identify the current user's plant category and change the relevant parameters to provide the most suitable environment for your plant.
 
 
 **Video demo**
