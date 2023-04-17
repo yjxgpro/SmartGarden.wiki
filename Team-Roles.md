@@ -49,17 +49,19 @@ Help write
 ### Misc
 * Created README.md
 * Design logo and slogan  
+* Record and clip video
 
 ### Wiki
 * [Home](https://github.com/yjxgpro/SmartGarden/wiki#welcome-to-the-smartgarden-wiki)  
 * [Harewares](https://github.com/yjxgpro/SmartGarden/wiki/Set-up-your-own-SmartGarden!)  
-* [Harewares](https://github.com/yjxgpro/SmartGarden/wiki/Drivers)  
+* [Drivers](https://github.com/yjxgpro/SmartGarden/wiki/Drivers)  
 * [Marketing](https://github.com/yjxgpro/SmartGarden/wiki/Marketing)  
 * [Social Media](https://github.com/yjxgpro/SmartGarden/wiki/Social_Media)  
 * [Team setup and Management](https://github.com/yjxgpro/SmartGarden/wiki/organization)  
 * [Team roles](https://github.com/yjxgpro/SmartGarden/wiki/Team-Roles)  
+* [Discussion](https://github.com/yjxgpro/SmartGarden/wiki/Discussion) 
 
-##  1. Shuhan Dai (GitHub username: [latte-dai](https://github.com/latte-dai)) GUID: 2742227
+##  4. Shuhan Dai (GitHub username: [latte-dai](https://github.com/latte-dai)) GUID: 2742227
 ### Software
 Responsible for Soil moisture detection and automatic watering, also the integration of the whole parts.
 
@@ -76,3 +78,8 @@ Windows
 ### Hardware
 * Connect soilsensor and motor.
 * Build SmartGarden system, connect all parts  
+
+### Wiki
+* [Drivers](https://github.com/yjxgpro/SmartGarden/wiki/Drivers)   
+* [Harewares](https://github.com/yjxgpro/SmartGarden/wiki/Set-up-your-own-SmartGarden!)  
+* [GUI and running Smartgarden](https://github.com/yjxgpro/SmartGarden/wiki/gui_window.md)
