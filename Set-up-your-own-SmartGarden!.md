@@ -26,11 +26,13 @@ Click here:
 
 For details on installing i2c, please see: .
 ## L289n
-<img src="https://user-images.githubusercontent.com/34979848/232326506-191fba8b-e9ad-42c0-b5f8-483abf1a0818.png" alt="L298N" width="400" height="300"/>
+<img src="https://user-images.githubusercontent.com/34979848/232326506-191fba8b-e9ad-42c0-b5f8-483abf1a0818.png" alt="L298N" width="400" height="300"/> 
 
-### Water pump motor
-### 
-write here
+We use the L298n as a switch, with the ENA controlling the pump on and off and the ENB controlling the fan on and off.  
+ENA connect to GPIO21  IN1 connect to GPIO 20 IN2 connect to GPIO 26  
+ENB connect to GPIO17  IN3 connect to GPIO 22 IN4 connect to GPIO 27  
+The positive and negative terminals of the water pump and fan are connected to the outputs of ENA and ENB respectively
+
 
 ## Pan-tilt
 
