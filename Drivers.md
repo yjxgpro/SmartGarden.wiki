@@ -56,7 +56,30 @@ make -j4
 sudo make install
 sudo ldconfig
 ```
+
+### Installing i2c  
+1.To update the package list, open the terminal and run the following command. Then install the i2c-tools and python-smbus packages
+```
+sudo apt update
+sudo apt-get install i2c-tools python-smbus
+```
+2.To enable the I2C bus, open the "raspi-config" interface 
+```
+sudo raspi-config
+```
+Select "Interfacing Options" from the menu,
+
+![i2c设置](https://user-images.githubusercontent.com/122289736/232351016-d9271ae7-36c0-4991-9ec6-24f553a05863.png)
+
+Select the "I2C" option and enable it.
+
+3.To make the changes take effect, you need to reboot the Raspberry Pi. After the reboot, you can confirm if the I2C bus is working properly by running the following command in the terminal. If the output shows the I2C bus address, it means that the I2C bus has been successfully installed and is working properly:
+```
+sudo i2cdetect -y 1
+``` 
+
 Instructions based on:  
-https://blog.csdn.net/cqltbe131421/article/details/129699990
+https://blog.csdn.net/cqltbe131421/article/details/129699990  
+https://www.mathworks.com/help/supportpkg/raspberrypiio/ref/enablei2c.html
 
 
