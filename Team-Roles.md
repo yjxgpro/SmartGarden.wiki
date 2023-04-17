@@ -7,9 +7,7 @@ Responsible for pest detection algorithm and connection with servo
 * CMakeLists.txt
 
 Also wrote part of the gui
-* MainWindow.h
-* MainWindow.cpp
-* main.cpp
+
 ### Hardware
 * Helped with servo setup
 
