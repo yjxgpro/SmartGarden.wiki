@@ -15,3 +15,4 @@
 ### Tests and Analysis
 [**1.Tests**](https://github.com/yjxgpro/SmartGarden/wiki/Test)  
 [**2.Analysis**](https://github.com/yjxgpro/SmartGarden/wiki/analysis)
+[**2.Discussion of Project**](https://github.com/yjxgpro/SmartGarden/wiki/analysis)
