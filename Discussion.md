@@ -1,0 +1,4 @@
+### Discussion of Project
+In the smartgarden project, we managed to use threads and callback functions to write event-driven software that allows the Raspberry Pi to "diagnose" the state of plants and provide necessary compensations. During the design process of the three main modules of smart garden, corresponding team members wrote unit tests for various code modules to ensure that errors are not introduced into the code during development. In addition, we conducted various on-site tests for different lighting environments to ensure that all software components work properly when integrated into the final product. The benefits of this project are summarized in the complete implementation of Home for the software written for this course, and because it is open source, it establishes an excellent framework for future developers to participate in its future development.
+
+A video demonstration of the code work can be found at the following link:
