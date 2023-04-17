@@ -24,7 +24,7 @@ Click here:
 [BH1750.pdf](https://github.com/yjxgpro/SmartGarden/files/11242638/BH1750.pdf)
 
 
-For details on installing i2c, please see: ***.
+For details on installing i2c, please see: .
 ## L289n
 <img src="https://user-images.githubusercontent.com/34979848/232326506-191fba8b-e9ad-42c0-b5f8-483abf1a0818.png" alt="L298N" width="400" height="300"/>
 
