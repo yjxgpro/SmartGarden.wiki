@@ -4,3 +4,7 @@ As the coordinates of the pests are detected and passed to the servos in the for
 
 ## BH1750 light sensor i2C test
 
+
+## Full Integration Test
+In addition to unit testing, we also conducted full integration testing. We installed all the devices and put them into working mode, and we can see that each module is working normally. When the camera detects insects, the servo will immediately follow the captured coordinates and the fan will also start immediately to drive away the insects. In addition, the temperature and humidity sensors are also functioning normally. When soil dryness is detected, the water pump will immediately start to supply water to the soil.
+
