@@ -5,3 +5,5 @@ In order to provide a better user experience, we have created a GUI to facilitat
 
 ## Implementation
 We used QT5 to implement our design
+
+![guiu](https://user-images.githubusercontent.com/76874113/232591059-c97135d6-63d6-494f-b590-3505d35b7860.png)
