@@ -32,10 +32,33 @@ Responsible for servo pest tracking algorithm
 ### Software
 Responsible for light care for plant.
 * BH1750.cpp
-* BH1750.h
+* BH1750.h  
+
+Help write
+* Servo.h
+* Servo.cpp
+* main.cpp
+* pestdetect.cpp
+* CMakeLists.txt
 ### Hardware
-* 
+* Build SmartGarden system, connect all parts  
+* Connect BH1750 light sensor to Pi
+
 ### Social Media
+* 10 posts on twitter, 3 vedios on youtube
+* Github promotion 
+
 ### Misc
+* Created README.md
+* Design logo and slogan  
+
 ### Wiki
+* [Home](https://github.com/yjxgpro/SmartGarden/wiki#welcome-to-the-smartgarden-wiki)  
+* [Harewares](https://github.com/yjxgpro/SmartGarden/wiki/Set-up-your-own-SmartGarden!)  
+* [Harewares](https://github.com/yjxgpro/SmartGarden/wiki/Drivers)  
+* [Marketing](https://github.com/yjxgpro/SmartGarden/wiki/Marketing)  
+* [Social Media](https://github.com/yjxgpro/SmartGarden/wiki/Social_Media)  
+* [Team setup and Management](https://github.com/yjxgpro/SmartGarden/wiki/organization)  
+* [Team roles](https://github.com/yjxgpro/SmartGarden/wiki/Team-Roles)  
+
 ##  1. Aymen Benylles (GitHub username: [AymenB98](https://github.com/AymenB98)) GUID: 2258021
