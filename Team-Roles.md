@@ -59,4 +59,40 @@ Help write
 * [Team setup and Management](https://github.com/yjxgpro/SmartGarden/wiki/organization)  
 * [Team roles](https://github.com/yjxgpro/SmartGarden/wiki/Team-Roles)  
 
-##  1. Aymen Benylles (GitHub username: [AymenB98](https://github.com/AymenB98)) GUID: 2258021
+##  1. Shuhan Dai (GitHub username: [latte-dai](https://github.com/latte-dai)) GUID: 2742227
+### Software
+Responsible for Soil moisture detection and automatic watering, also the integration of the whole parts.
+
+Raspberry Pi
+* soilSensor.h
+* soilSensor.cpp
+* main.cpp
+* CMakeLists.txt
+Windows
+* main.cpp
+* picamera.h
+* picamera.cpp
+
+### Hardware
+* Connect soilsensor and motor.
+* Build SmartGarden system, connect all parts  
+
+
+##  1. Shuhan Dai (GitHub username: [latte-dai](https://github.com/latte-dai)) GUID: 2742227
+### Software
+Responsible for Soil moisture detection and automatic watering, also the integration of the whole parts.
+
+Raspberry Pi
+* soilSensor.h
+* soilSensor.cpp
+* main.cpp
+* CMakeLists.txt
+Windows
+* main.cpp
+* picamera.h
+* picamera.cpp
+
+### Hardware
+* Connect soilsensor and motor.
+* Build SmartGarden system, connect all parts  
+
