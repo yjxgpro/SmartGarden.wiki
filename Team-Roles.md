@@ -13,6 +13,12 @@ Also wrote part of the gui
 ### Hardware
 * Helped with servo setup
 
+### Wiki
+Wrote/contributed to the following Wiki pages:
+* [GUI Window](https://github.com/yjxgpro/SmartGarden/wiki/GUI-design)
+* [Team Roles](https://github.com/yjxgpro/SmartGarden/wiki/Team-Roles)
+* [Tests](https://github.com/yjxgpro/SmartGarden/wiki/Test-and-Analysis)
+
  
 ##  2. Anthony Jin (GitHub username: [Anthont-Jin](https://github.com/Anthony-Jin)) GUID: 2789782
 ### Software
