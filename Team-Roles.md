@@ -17,7 +17,7 @@ Also wrote part of the gui
 Wrote/contributed to the following Wiki pages:
 * [GUI Window](https://github.com/yjxgpro/SmartGarden/wiki/GUI-window)
 * [Team Roles](https://github.com/yjxgpro/SmartGarden/wiki/Team-Roles)
-* [Tests](https://github.com/yjxgpro/SmartGarden/wiki/Test-and-Analysis)
+* [Tests](https://github.com/yjxgpro/SmartGarden/wiki/Test)
 
  
 ##  2. Anthony Jin (GitHub username: [Anthont-Jin](https://github.com/Anthony-Jin)) GUID: 2789782
