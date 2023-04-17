@@ -5,7 +5,7 @@
 [**2.Drivers**](https://github.com/yjxgpro/SmartGarden/wiki/Drivers)  
 [**3.GUI and Running the Smartgarden**](https://github.com/yjxgpro/SmartGarden/wiki/gui_window.md)  
 ### GUI Design
-[**GUI Window**](https://github.com/yjxgpro/SmartGarden/wiki/GUI-design)  
+[**GUI Window**](https://github.com/yjxgpro/SmartGarden/wiki/GUI-window)  
 ### Promotion
 [**1.Marketing**](https://github.com/yjxgpro/SmartGarden/wiki/Marketing)  
 [**2.Social Media**](https://github.com/yjxgpro/SmartGarden/wiki/Social_Media)
