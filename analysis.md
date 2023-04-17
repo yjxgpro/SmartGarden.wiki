@@ -17,6 +17,6 @@ Assuming the distance between the camera and default plane is l, and the distanc
 ###
 The error grows linearly w.r.t. the displacement and non-linearly w.r.t. the offset angle.
 
- 
-
-
+### Unstable points on the servo
+When the servos are commissioned individually, the servo trajectory is normal, but when integrated the servos have an abnormal shaking motion.
+The analysis revealed that it could be related to the circuit connections. We have connected both the 5v and GND of the Raspberry Pi to the board and all the devices that need power are connected to it. Therefore there could be interference between the circuits and possibly insufficient power supply. So we connected the power supply for each module to the Raspberry Pi separately, which reduced the impact to some extent. However, the best solution would be to use a battery to power these devices individually, which would give the best results.
