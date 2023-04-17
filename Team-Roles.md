@@ -15,7 +15,7 @@ Also wrote part of the gui
 
 ### Wiki
 Wrote/contributed to the following Wiki pages:
-* [GUI Window](https://github.com/yjxgpro/SmartGarden/wiki/GUI-design)
+* [GUI Window](https://github.com/yjxgpro/SmartGarden/wiki/GUI-window)
 * [Team Roles](https://github.com/yjxgpro/SmartGarden/wiki/Team-Roles)
 * [Tests](https://github.com/yjxgpro/SmartGarden/wiki/Test-and-Analysis)
 
